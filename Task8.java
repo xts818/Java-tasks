@@ -9,7 +9,7 @@ public class Task8 {
     }
     public static InputArgs parseCmdArgs(String[] args) {
         if (args.length != 2) {
-            throw new IllegalArgumentException("Укажите: java Task25 input.txt output.txt");
+            throw new IllegalArgumentException("Укажите: java Task8 input.txt output.txt");
         }
         return new InputArgs(args[0], args[1]);
     }
