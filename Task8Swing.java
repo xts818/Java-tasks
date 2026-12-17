@@ -77,6 +77,6 @@ public class Task8Swing extends JFrame {
         JOptionPane.showMessageDialog(this, e.getMessage(), "Ошибка", JOptionPane.ERROR_MESSAGE);
     }
     public static void main(String[] args) {
-        SwingUtilities.invokeLater(() -> new Task25Swing().setVisible(true));
+        SwingUtilities.invokeLater(() -> new Task8Swing().setVisible(true));
     }
 }
